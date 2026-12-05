@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 DATA = Path('/home/ipal/projects/jlpt-n4-app/data/cards.json')
 OUT = HERE / 'flashcard.html'
 FIELDS = {
-    'kanji': ('f', 'on', 'kun', 'm', 'w'),
+    'kanji': ('f', 'on', 'kun', 'm', 'w', 'wd'),
     'kata': ('f', 'r', 'm', 'p'),
     'bunpou': ('f', 'fm', 'm', 'ex', 'exid'),
 }
@@ -76,7 +76,9 @@ header{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid #
 .yomi b{font-size:.85rem;color:#666}
 .yomi span{font-size:1.25rem}
 .words{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
-.words span{border:1px solid #999;border-radius:1rem;padding:.15rem .7rem;font-size:1.05rem}
+.words .chip{border:1px solid #999;border-radius:1rem;padding:.15rem .7rem;font-size:1.05rem;background:#fff;min-height:0}
+.words .chip.on{background:#14467a;border-color:#14467a;color:#fff}
+.chipinfo{margin:.35rem 0 0;text-align:center;font-size:.92rem;color:#444;min-height:1.2em}
 .form{width:100%;background:#eee;border-radius:.4rem;padding:.5rem .6rem;font-size:.95rem}
 .example{font-size:1.15rem;line-height:1.8}
 #empty{margin-top:.9rem;padding:2rem 1rem;text-align:center;border:2px dashed #999;border-radius:.8rem}
@@ -211,8 +213,21 @@ JS = """
       yomi.append(el('b', '', 'on'), el('span', '', card.on || '—', 'ja'),
                   el('b', '', 'kun'), el('span', '', card.kun || '—', 'ja'));
       var words = el('div', 'words');
-      card.w.forEach(function (w) { words.append(el('span', '', w, 'ja')); });
-      return [yomi, el('p', 'meaning', card.m), words];
+      var info = el('p', 'chipinfo');
+      info.hidden = true;
+      (card.wd || []).forEach(function (d) {
+        var chip = el('button', 'chip', d.w, 'ja');
+        chip.type = 'button';
+        chip.addEventListener('click', function (ev) {
+          ev.stopPropagation();  // a chip tap must not flip the card
+          words.querySelectorAll('.chip.on').forEach(function (c) { c.classList.remove('on'); });
+          chip.classList.add('on');
+          info.hidden = false;
+          info.textContent = d.w + ' — ' + (d.r || '?') + (d.m ? ' · ' + d.m : '');
+        });
+        words.append(chip);
+      });
+      return [yomi, el('p', 'meaning', card.m), words, info];
     }
     return [el('p', 'form', card.fm), el('p', 'meaning', card.m),
             el('p', 'example', card.ex, 'ja'), el('p', 'grey', card.exid)];
@@ -302,6 +317,7 @@ JS = """
   $('card').addEventListener('click', flip);
   $('card').addEventListener('keydown', function (ev) {
     if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    if (ev.target.closest && ev.target.closest('.words')) return;  // chips have their own action
     ev.preventDefault();
     flip();
   });
