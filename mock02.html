@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>JLPT N4 模擬試験 第2回</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0 auto;max-width:40rem;padding:0 .75rem 2rem;font-size:17px;line-height:1.8;color:#111;background:#fff;
+ font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+ overflow-wrap:anywhere}
+[hidden]{display:none!important}
+p{margin:0 0 .4rem}
+a{color:#14467a}
+header.bar{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid #ccc;margin:0 -.75rem;padding:.25rem .75rem}
+.barrow{display:flex;align-items:center;gap:.5rem}
+.bartitle{flex:1;min-width:0;font-size:.78rem;line-height:1.4}
+.score{font-size:.82rem;border:1px solid #999;border-radius:1rem;padding:.1rem .6rem;white-space:nowrap}
+#reset{min-height:44px;min-width:44px;padding:0 .7rem;font:inherit;font-size:.82rem;background:#fff;color:#111;
+ border:1px solid #999;border-radius:.4rem}
+nav.chips{display:flex;gap:.35rem;overflow-x:auto;padding:.25rem 0}
+nav.chips a{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;
+ padding:0 .6rem;font-size:.82rem;text-decoration:none;color:#111;border:1px solid #bbb;border-radius:.4rem}
+h2{font-size:1.05rem;border-bottom:2px solid #111;margin:1.75rem 0 .5rem;padding-bottom:.2rem}
+section{scroll-margin-top:7.5rem}
+h3{font-size:.95rem;background:#eee;border-left:3px solid #111;padding:.5rem .6rem;margin:1.25rem 0 .75rem}
+.passage,.notice{border:1px solid #888;border-radius:.3rem;padding:.75rem .85rem;margin:1rem 0;line-height:1.95}
+.passage p{text-indent:1em}
+.notice h4{margin:0 0 .5rem;font-size:1rem;text-align:center}
+.notice ul{margin:0;padding-left:1.2rem}
+.small{font-size:.85rem;color:#444}
+.item{margin:0 0 1.75rem}
+.stem{display:flex;gap:.6rem;margin-bottom:.5rem}
+.num{flex:none;min-width:1.5rem;font-weight:700}
+.stemtext{flex:1;min-width:0}
+u{text-decoration-thickness:1px;text-underline-offset:4px}
+.blank{display:inline-block;min-width:3em;border-bottom:1px solid #111}
+.star{display:inline-block;border:1px solid #111;padding:0 .3em;font-size:.8em;line-height:1.4}
+.tried{font-size:.78rem;color:#8a4b00}
+.opt{margin-bottom:.45rem}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;min-height:48px;
+ padding:.45rem .75rem;font:inherit;line-height:1.6;text-align:left;color:#111;-webkit-text-fill-color:#111;
+ background:#fff;border:2px solid #bbb;border-radius:.45rem;opacity:1;touch-action:manipulation;
+ transition:background-color 120ms,border-color 120ms}
+.mark{flex:none;font-weight:700}
+.opt button.wrong{border-color:#c62828;background:#fdecea}
+.opt button.right{border-color:#2e7d32;background:#e8f5e9}
+.why{font-size:.86rem;color:#555;line-height:1.7;margin:.3rem 0 .6rem 1.25rem}
+.expl{font-size:.92rem;line-height:1.75;border-left:3px solid #2e7d32;padding:.2rem 0 .2rem .75rem;margin-top:.6rem}
+.ans{font-weight:700}
+footer{display:flex;flex-wrap:wrap;gap:.5rem;border-top:1px solid #ccc;padding-top:1rem;margin-top:2rem}
+footer a,.card{border:1px solid #999;border-radius:.45rem;text-decoration:none}
+footer a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 .5rem}
+h1{font-size:1.2rem;margin:1.25rem 0 .5rem}
+.card{display:flex;justify-content:space-between;align-items:center;gap:.75rem;min-height:64px;padding:.5rem .9rem;
+ margin:.75rem 0;color:#111}
+.card strong{font-size:1.15rem}
+</style>
+</head>
+<body data-key="jlpt-n4-mock02-v1">
+<header class="bar">
+<div class="barrow"><span class="bartitle" lang="ja">JLPT N4 模擬試験 第2回</span>
+<span class="score" id="score">benar 0/69</span>
+<button type="button" id="reset">Reset</button></div>
+<nav class="chips" lang="ja"><a href="#m1">問題1</a><a href="#m2">問題2</a><a href="#m3">問題3</a><a href="#m4">問題4</a><a href="#m5">問題5</a><a href="#m6">問題6</a><a href="#m7">問題7</a><a href="#m8">問題8</a><a href="#m9">問題9</a><a href="#m10">問題10</a><a href="#m11">問題11</a></nav>
+</header>
+<main lang="ja">
+<h2>言語知識（文字・語彙）　２５分</h2>
+<section id="m1">
+<h3>問題１　＿＿の ことばは どう 読みますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="0" data-a="1">
+<div class="stem"><span class="num">1</span><div class="stemtext">わたしの <u>教室</u>は ２階に あります。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　きょうしつ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　きょしつ</span><span class="mark"></span></button>
+<div class="why" hidden><p>きょしつ＝「う」hilang; きょう jadi きょ.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　きょうじつ</span><span class="mark"></span></button>
+<div class="why" hidden><p>きょうじつ＝「室」diberi dakuten (じつ), padahal シツ.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　こうしつ</span><span class="mark"></span></button>
+<div class="why" hidden><p>こうしつ＝きょう→こう; vokal panjang di tempat yang salah.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　きょうしつ</p><p>「教」キョウ（拗音 きょ）＋「室」シツ。Kedua kanji on-yomi, しつ bukan しち.</p></div></article>
+<article class="item" data-i="1" data-a="2">
+<div class="stem"><span class="num">2</span><div class="stemtext">きょうの <u>宿題</u>は 多いです。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　しゅうだい</span><span class="mark"></span></button>
+<div class="why" hidden><p>しゅうだい＝しゅ diberi う panjang; 宿題 tidak pernah しゅう.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　しゅくだい</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　しゅだい</span><span class="mark"></span></button>
+<div class="why" hidden><p>しゅだい＝「く」hilang, jadi kata lain (主題 しゅだい).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　じゅくだい</span><span class="mark"></span></button>
+<div class="why" hidden><p>じゅくだい＝「宿」diberi dakuten (じゅ), padahal シュク.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　しゅくだい</p><p>「宿」シュク（拗音 しゅ, tanpa う panjang）＋「題」ダイ.</p></div></article>
+<article class="item" data-i="2" data-a="4">
+<div class="stem"><span class="num">3</span><div class="stemtext">試験の <u>準備</u>で いそがしいです。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　じゅんぴ</span><span class="mark"></span></button>
+<div class="why" hidden><p>じゅんぴ＝「備」jadi ぴ (handakuten); 準備 selalu び, bukan ぴ.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　しゅんび</span><span class="mark"></span></button>
+<div class="why" hidden><p>しゅんび＝じゅん→しゅん; 準 tidak dibaca しゅん.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　じゅび</span><span class="mark"></span></button>
+<div class="why" hidden><p>じゅび＝「ん」hilang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　じゅんび</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　じゅんび</p><p>「準」ジュン（n dipertahankan）＋「備」ビ. ん harus muncul penuh.</p></div></article>
+<article class="item" data-i="3" data-a="3">
+<div class="stem"><span class="num">4</span><div class="stemtext">先生が 文法を <u>説明</u>して くれました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　せつめ</span><span class="mark"></span></button>
+<div class="why" hidden><p>せつめ＝「い」hilang; 説明 selalu めい.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ぜつめい</span><span class="mark"></span></button>
+<div class="why" hidden><p>ぜつめい＝「説」diberi dakuten (ぜつ), padahal セツ.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　せつめい</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　せちめい</span><span class="mark"></span></button>
+<div class="why" hidden><p>せちめい＝つ→ち; 説 tidak dibaca ち.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　せつめい</p><p>「説」セツ（促音 つ）＋「明」メイ（panjang ei）.</p></div></article>
+<article class="item" data-i="4" data-a="2">
+<div class="stem"><span class="num">5</span><div class="stemtext"><u>近所</u>に 新しい パン屋が できました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　きんしょ</span><span class="mark"></span></button>
+<div class="why" hidden><p>きんしょ＝tanpa dakuten; bentuk ini tidak dipakai untuk 近所.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　きんじょ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　きんじょう</span><span class="mark"></span></button>
+<div class="why" hidden><p>きんじょう＝じょ diberi う panjang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ちかじょ</span><span class="mark"></span></button>
+<div class="why" hidden><p>ちかじょ＝「近」dibaca 訓読み ちか (近い), dicampur dengan on-yomi じょ.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　きんじょ</p><p>「近」キン（on-yomi）＋「所」ショ, tapi 連濁 membuat しょ→じょ.</p></div></article>
+<article class="item" data-i="5" data-a="1">
+<div class="stem"><span class="num">6</span><div class="stemtext">来月、<u>引っ越し</u>を します。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ひっこし</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ひこし</span><span class="mark"></span></button>
+<div class="why" hidden><p>ひこし＝小さい っ hilang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ひっこうし</span><span class="mark"></span></button>
+<div class="why" hidden><p>ひっこうし＝「越」diberi う panjang; 越し adalah こし.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ひっごし</span><span class="mark"></span></button>
+<div class="why" hidden><p>ひっごし＝こ→ご (dakuten); tidak ada kata ひっごし.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　ひっこし</p><p>「引」ヒキ＋「越」コシ, terjadi 促音便: ひきこし→ひっこし.</p></div></article>
+<article class="item" data-i="6" data-a="4">
+<div class="stem"><span class="num">7</span><div class="stemtext">あしたの <u>予定</u>を 教えて ください。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ようてい</span><span class="mark"></span></button>
+<div class="why" hidden><p>ようてい＝よ diberi う panjang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　よでい</span><span class="mark"></span></button>
+<div class="why" hidden><p>よでい＝てい→でい (dakuten); 定 tidak dibaca でい.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　よって</span><span class="mark"></span></button>
+<div class="why" hidden><p>よって＝bentuk て dari よる (kata lain sama sekali).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　よてい</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　よてい</p><p>「予」ヨ＋「定」テイ. Dua on-yomi pendek, tanpa vokal panjang.</p></div></article>
+<article class="item" data-i="7" data-a="3">
+<div class="stem"><span class="num">8</span><div class="stemtext">あしたの <u>授業</u>は ９時から 始まります。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　じゅきょう</span><span class="mark"></span></button>
+<div class="why" hidden><p>じゅきょう＝「業」dibaca きょう; 業 adalah ぎょう (dengan dakuten).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　じゅうぎょう</span><span class="mark"></span></button>
+<div class="why" hidden><p>じゅうぎょう＝「授」diberi う panjang; 授 adalah じゅ pendek.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　じゅぎょう</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　しゅぎょう</span><span class="mark"></span></button>
+<div class="why" hidden><p>しゅぎょう＝じゅ→しゅ; 授 tidak dibaca しゅ.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　じゅぎょう</p><p>「授」ジュ（拗音 じゅ, tanpa う panjang）＋「業」ギョウ（拗音 ぎょ＋長音 う）.</p></div></article>
+<article class="item" data-i="8" data-a="2">
+<div class="stem"><span class="num">9</span><div class="stemtext">コンビニの <u>店員</u>に みちを 聞きました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ていいん</span><span class="mark"></span></button>
+<div class="why" hidden><p>ていいん＝「ん」hilang dan い jadi panjang; beda kata (定員 ていいん).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　てんいん</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　てんにん</span><span class="mark"></span></button>
+<div class="why" hidden><p>てんにん＝い→に; 員 tidak dibaca にん di sini.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　でんいん</span><span class="mark"></span></button>
+<div class="why" hidden><p>でんいん＝て→で (dakuten).</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　てんいん</p><p>「店」テン（ん penuh）＋「員」イン.</p></div></article>
+</section>
+<section id="m2">
+<h3>問題２　＿＿の ことばは 漢字で どう 書きますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="9" data-a="2">
+<div class="stem"><span class="num">1</span><div class="stemtext">アルバイトを 休む ときは、店長に <u>れんらく</u>して ください。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　連落</span><span class="mark"></span></button>
+<div class="why" hidden><p>連落＝落 (jatuh) salah; bunyinya らく tapi kanjinya bukan untuk 連絡.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　連絡</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　運絡</span><span class="mark"></span></button>
+<div class="why" hidden><p>運絡＝運 (membawa/nasib) salah kanji pertama.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　連各</span><span class="mark"></span></button>
+<div class="why" hidden><p>連各＝各 (masing-masing) salah; mirip 絡 tapi beda radikal.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　連絡</p><p>れんらく = menghubungi. 「連」+「絡」(benang sutra 糸).</p></div></article>
+<article class="item" data-i="10" data-a="4">
+<div class="stem"><span class="num">2</span><div class="stemtext">引っ越しの ことを 友だちに <u>そうだん</u>しました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　想談</span><span class="mark"></span></button>
+<div class="why" hidden><p>想談＝想 (pikiran/perasaan) bukan 相.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　相淡</span><span class="mark"></span></button>
+<div class="why" hidden><p>相淡＝淡 (tipis) bukan 談; Radikal 氵 vs 言.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　祖談</span><span class="mark"></span></button>
+<div class="why" hidden><p>祖談＝祖 (nenek moyang) bukan 相.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　相談</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　相談</p><p>そうだん = berkonsultasi. 「相」+「談」(pembicaraan, radikal 言).</p></div></article>
+<article class="item" data-i="11" data-a="1">
+<div class="stem"><span class="num">3</span><div class="stemtext">はじめての アルバイトで、いい <u>けいけん</u>を しました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　経験</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　軽験</span><span class="mark"></span></button>
+<div class="why" hidden><p>軽験＝軽 (ringan) bukan 経; keduanya dibaca けい.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　経検</span><span class="mark"></span></button>
+<div class="why" hidden><p>経検＝検 (memeriksa) bukan 験.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　径験</span><span class="mark"></span></button>
+<div class="why" hidden><p>径験＝径 (diameter/jalan kecil) bukan 経.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　経験</p><p>けいけん = pengalaman. 「経」(melewati) +「験」(menguji).</p></div></article>
+<article class="item" data-i="12" data-a="3">
+<div class="stem"><span class="num">4</span><div class="stemtext">この 町は バスも 電車も あって、とても <u>べんり</u>です。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　便理</span><span class="mark"></span></button>
+<div class="why" hidden><p>便理＝理 (logika) bukan 利; keduanya り.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　使利</span><span class="mark"></span></button>
+<div class="why" hidden><p>使利＝使 (memakai) bukan 便; bentuk kanji mirip.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　便利</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　便別</span><span class="mark"></span></button>
+<div class="why" hidden><p>便別＝別 (terpisah) bukan 利.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　便利</p><p>べんり = praktis. 「便」+「利」(menguntungkan).</p></div></article>
+<article class="item" data-i="13" data-a="2">
+<div class="stem"><span class="num">5</span><div class="stemtext">学校の 授業で 日本の <u>ぶんか</u>に ついて 習いました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　分化</span><span class="mark"></span></button>
+<div class="why" hidden><p>分化＝分 (membagi) bukan 文; 分化 = pemisahan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　文化</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　文花</span><span class="mark"></span></button>
+<div class="why" hidden><p>文花＝花 (bunga) bukan 化.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　分花</span><span class="mark"></span></button>
+<div class="why" hidden><p>分花＝salah kedua kanji.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　文化</p><p>ぶんか = budaya. 「文」+「化」.</p></div></article>
+<article class="item" data-i="14" data-a="4">
+<div class="stem"><span class="num">6</span><div class="stemtext">新しい 町で みちが わからないので、<u>ちず</u>を 買いました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　池図</span><span class="mark"></span></button>
+<div class="why" hidden><p>池図＝池 (kolam) bukan 地.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　地円</span><span class="mark"></span></button>
+<div class="why" hidden><p>地円＝円 (lingkaran/yen) bukan 図.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　知図</span><span class="mark"></span></button>
+<div class="why" hidden><p>知図＝知 (tahu), dibaca ち tapi kanjinya salah.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　地図</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　地図</p><p>ちず = peta. 「地」+「図」(gambar/denah).</p></div></article>
+</section>
+<section id="m3">
+<h3>問題３　（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="15" data-a="1">
+<div class="stem"><span class="num">1</span><div class="stemtext">先生、この 文法が よく わからないので、もう 一度（　）ください。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　説明して</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　案内して</span><span class="mark"></span></button>
+<div class="why" hidden><p>案内して (memandu/mengantar) untuk tempat atau orang, bukan 文法.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　紹介して</span><span class="mark"></span></button>
+<div class="why" hidden><p>紹介して (memperkenalkan) untuk orang atau barang baru, bukan penjelasan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　招待して</span><span class="mark"></span></button>
+<div class="why" hidden><p>招待して (mengundang) ke acara; tidak berhubungan dengan 文法.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　説明して</p><p>Kunci: objeknya 文法 (tata bahasa) → tindakan yang cocok adalah menjelaskan.</p></div></article>
+<article class="item" data-i="16" data-a="2">
+<div class="stem"><span class="num">2</span><div class="stemtext">引っ越しの 日は 荷物が 多いですから、友だちに トラックまで 荷物を（　）のを 手伝って もらいました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　急ぐ</span><span class="mark"></span></button>
+<div class="why" hidden><p>急ぐ (bergegas): tidak mengambil 荷物 sebagai objek; 荷物を急ぐ tidak ada.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　運ぶ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　走る</span><span class="mark"></span></button>
+<div class="why" hidden><p>走る (berlari): orang yang berlari, bukan barang yang dipindah.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　曲がる</span><span class="mark"></span></button>
+<div class="why" hidden><p>曲がる (berbelok): menerangkan arah, bukan memindahkan barang.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　運ぶ</p><p>Kunci: 荷物 + トラック → memindahkan barang.</p></div></article>
+<article class="item" data-i="17" data-a="3">
+<div class="stem"><span class="num">3</span><div class="stemtext">新しい 部屋は 前より（　）ので、友だちが 来ても ゆっくり できます。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　せまい</span><span class="mark"></span></button>
+<div class="why" hidden><p>せまい (sempit): kebalikannya, tamu tidak akan nyaman.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　くらい</span><span class="mark"></span></button>
+<div class="why" hidden><p>くらい (gelap): tidak berhubungan dengan ゆっくり できる.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ひろい</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　おもい</span><span class="mark"></span></button>
+<div class="why" hidden><p>おもい (berat): untuk benda, bukan ruangan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　ひろい</p><p>Kunci: 「ゆっくり できる」= ruangannya lega.</p></div></article>
+<article class="item" data-i="18" data-a="1">
+<div class="stem"><span class="num">4</span><div class="stemtext">授業中に 友だちと 話して いたら、先生に（　）。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　注意されました</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　説明されました</span><span class="mark"></span></button>
+<div class="why" hidden><p>説明されました: guru menjelaskan, bukan menegur; tidak cocok dengan 話して いたら.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　紹介されました</span><span class="mark"></span></button>
+<div class="why" hidden><p>紹介されました: diperkenalkan; tidak ada hubungan sebab-akibat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　招待されました</span><span class="mark"></span></button>
+<div class="why" hidden><p>招待されました: diundang; tidak masuk akal di kelas.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　注意されました</p><p>Kunci: 授業中に 話す = pelanggaran kecil → ditegur. Bentuk pasif 注意される.</p></div></article>
+<article class="item" data-i="19" data-a="4">
+<div class="stem"><span class="num">5</span><div class="stemtext">コンビニの アルバイトは 立ち仕事ですから、一日 立って いると 足が（　）なります。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　たかく</span><span class="mark"></span></button>
+<div class="why" hidden><p>たかく (tinggi): 足が高くなる tidak dipakai untuk rasa.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　つよく</span><span class="mark"></span></button>
+<div class="why" hidden><p>つよく (kuat): 足が強くなる = jadi kuat, bukan keluhan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　はやく</span><span class="mark"></span></button>
+<div class="why" hidden><p>はやく (cepat): tidak menerangkan rasa sakit.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　いたく</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　いたく</p><p>Kunci: 立ち仕事 (kerja berdiri) → kaki sakit. 足が痛くなる = tetap.</p></div></article>
+<article class="item" data-i="20" data-a="1">
+<div class="stem"><span class="num">6</span><div class="stemtext">この 町は 車が 少なくて、空気が（　）です。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　きれい</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　こわい</span><span class="mark"></span></button>
+<div class="why" hidden><p>こわい (menakutkan): untuk suasana/kejadian, bukan udara.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　にがい</span><span class="mark"></span></button>
+<div class="why" hidden><p>にがい (pahit): untuk rasa makanan/obat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　つめたい</span><span class="mark"></span></button>
+<div class="why" hidden><p>つめたい (dingin): untuk benda/suhu, bukan kualitas udara.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　きれい</p><p>Kunci: 車が 少ない → udara bersih. 空気がきれい = kolokasi tetap.</p></div></article>
+<article class="item" data-i="21" data-a="4">
+<div class="stem"><span class="num">7</span><div class="stemtext">毎朝 同じ 時間に ごみを 出すので、近所の 人と よく（　）。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　見ます</span><span class="mark"></span></button>
+<div class="why" hidden><p>見ます (melihat): 人と見ます bukan untuk bertemu; yang benar 人に会います.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　聞きます</span><span class="mark"></span></button>
+<div class="why" hidden><p>聞きます (mendengar/bertanya): butuh objek suara/cerita.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　待ちます</span><span class="mark"></span></button>
+<div class="why" hidden><p>待ちます (menunggu): tidak menyatakan pertemuan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　会います</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　会います</p><p>Kunci: 同じ 時間 + 近所の 人 → bertemu.</p></div></article>
+<article class="item" data-i="22" data-a="2">
+<div class="stem"><span class="num">8</span><div class="stemtext">アルバイトを 始めた ばかりで、まだ 仕事に（　）いません。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　おぼえて</span><span class="mark"></span></button>
+<div class="why" hidden><p>おぼえて: 覚える memakai を (仕事を覚える), bukan に.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　なれて</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　かよって</span><span class="mark"></span></button>
+<div class="why" hidden><p>かよって (bolak-balik): 仕事に通う tidak wajar.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　はいって</span><span class="mark"></span></button>
+<div class="why" hidden><p>はいって (masuk): 仕事に入る bukan ungkapan untuk terbiasa.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　なれて</p><p>Kunci: 仕事に＋negatif = belum terbiasa. 慣れる memakai partikel に.</p></div></article>
+<article class="item" data-i="23" data-a="3">
+<div class="stem"><span class="num">9</span><div class="stemtext">アパートの となりに 住んで いる 人に、引っ越しの（　）を しました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　相談</span><span class="mark"></span></button>
+<div class="why" hidden><p>相談 (konsultasi): untuk masalah, bukan salam tetangga.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　説明</span><span class="mark"></span></button>
+<div class="why" hidden><p>説明 (penjelasan): tidak dipakai untuk salam.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　あいさつ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　質問</span><span class="mark"></span></button>
+<div class="why" hidden><p>質問 (pertanyaan): arahnya bertanya, bukan memperkenalkan diri.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　あいさつ</p><p>Kunci: tetangga baru → memberi salam. 引っ越しのあいさつ = frasa tetap.</p></div></article>
+<article class="item" data-i="24" data-a="4">
+<div class="stem"><span class="num">10</span><div class="stemtext">駅の 近くに 新しい スーパーが できて、買い物が（　）なりました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　じょうずに</span><span class="mark"></span></button>
+<div class="why" hidden><p>じょうずに: untuk keterampilan orang, bukan fasilitas.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ひまに</span><span class="mark"></span></button>
+<div class="why" hidden><p>ひまに (senggang): tidak berhubungan dengan belanja.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　げんきに</span><span class="mark"></span></button>
+<div class="why" hidden><p>げんきに: untuk kesehatan/orang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　べんりに</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　べんりに</p><p>Kunci: na-adjektiva + に + なる = perubahan keadaan. べんり→べんりに.</p></div></article>
+</section>
+<section id="m4">
+<h3>問題４　＿＿の 文と だいたい 同じ 意味の 文は どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="25" data-a="1">
+<div class="stem"><span class="num">1</span><div class="stemtext">すみません、<u>しばらく</u> ここで 待って ください。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　少しの 間</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ずっと</span><span class="mark"></span></button>
+<div class="why" hidden><p>ずっと (terus-menerus/selamanya): terlalu panjang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　すぐに</span><span class="mark"></span></button>
+<div class="why" hidden><p>すぐに (segera): menunjukkan waktu mulai, bukan lama menunggu.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　いつまでも</span><span class="mark"></span></button>
+<div class="why" hidden><p>いつまでも (selamanya): berlebihan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　少しの 間</p><p>しばらく = untuk sementara waktu (bukan sebentar sekali).</p></div></article>
+<article class="item" data-i="26" data-a="2">
+<div class="stem"><span class="num">2</span><div class="stemtext"><u>なるべく</u> 早く 家を 出た ほうが いいですよ。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ぜんぜん</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 ぜんぜん (sama sekali; harus negatif), 3 なかなか (sulit/agak; sering negatif), 4 ますます (makin): tidak setara.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　できるだけ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　なかなか</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 ぜんぜん (sama sekali; harus negatif), 3 なかなか (sulit/agak; sering negatif), 4 ますます (makin): tidak setara.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ますます</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 ぜんぜん (sama sekali; harus negatif), 3 なかなか (sulit/agak; sering negatif), 4 ますます (makin): tidak setara.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　できるだけ</p><p>なるべく = sedapat mungkin.</p></div></article>
+<article class="item" data-i="27" data-a="3">
+<div class="stem"><span class="num">3</span><div class="stemtext">大きい 音が して、<u>びっくり</u>しました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　よろこびました</span><span class="mark"></span></button>
+<div class="why" hidden><p>よろこびました (senang): reaksi positif, bukan kaget.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　なきました</span><span class="mark"></span></button>
+<div class="why" hidden><p>2 なきました (menangis), 4 わらいました (tertawa): reaksi lain.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　おどろきました</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　わらいました</span><span class="mark"></span></button>
+<div class="why" hidden><p>2 なきました (menangis), 4 わらいました (tertawa): reaksi lain.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　おどろきました</p><p>びっくりする = terkejut. おどろく = padanan netralnya.</p></div></article>
+<article class="item" data-i="28" data-a="2">
+<div class="stem"><span class="num">4</span><div class="stemtext">あしたまでに この 宿題を 全部 やるのは <u>むり</u>です。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　かんたんです</span><span class="mark"></span></button>
+<div class="why" hidden><p>かんたんです (mudah): kebalikan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　できません</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　いりません</span><span class="mark"></span></button>
+<div class="why" hidden><p>いりません (tidak perlu): beda makna; yang diminta adalah kemampuan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　たりません</span><span class="mark"></span></button>
+<div class="why" hidden><p>たりません (kurang): tentang jumlah, bukan kemungkinan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　できません</p><p>むり = tidak mungkin bisa.</p></div></article>
+<article class="item" data-i="29" data-a="4">
+<div class="stem"><span class="num">5</span><div class="stemtext">田中さんに 会うのは <u>ひさしぶり</u>です。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　はじめてです</span><span class="mark"></span></button>
+<div class="why" hidden><p>はじめてです: pertemuan pertama; beda total.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　きのうも 会いました</span><span class="mark"></span></button>
+<div class="why" hidden><p>きのうも 会いました: bertentangan dengan ひさしぶり.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　あまり 会いたく ありません</span><span class="mark"></span></button>
+<div class="why" hidden><p>あまり 会いたく ありません: soal keinginan, bukan jarak waktu.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　長い 間 会って いませんでした</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　長い 間 会って いませんでした</p><p>ひさしぶり = setelah lama tidak bertemu (bukan pertama kali).</p></div></article>
+</section>
+<section id="m5">
+<h3>問題５　つぎの ことばの 使い方として いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。</h3>
+<article class="item" data-i="30" data-a="1">
+<div class="stem"><span class="num">1</span><div class="stemtext">まにあう</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　きょうは 朝 早く 起きたので、１番 電車に まにあいました。</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　宿題を まにあって、先生に 出しました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>宿題を まにあって：間に合う tidak memakai を; 宿題は 出す.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　部屋を まにあって、きれいに しました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>部屋を まにあって：yang benar 片づける.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　友だちに 手紙を まにあいました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>手紙を まにあいました：yang benar 送る/出す.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1</p><p>間に合う = tiba/tersedia tepat waktu; intransitif, memakai に.</p></div></article>
+<article class="item" data-i="31" data-a="2">
+<div class="stem"><span class="num">2</span><div class="stemtext">かたづける</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　でんしゃに かたづけて、学校へ 行きました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>でんしゃに かたづけて：yang benar 間に合う.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　使った 物は、あとで かたづけて ください。</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　先生の 話を かたづけて、ノートに 書きました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>話を かたづけて：yang benar 聞く/メモする.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　国から 来た 友だちに 日本語を かたづけました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>日本語を かたづけました：yang benar 教える.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2</p><p>片づける = merapikan benda yang berserakan.</p></div></article>
+<article class="item" data-i="32" data-a="1">
+<div class="stem"><span class="num">3</span><div class="stemtext">よやく</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　レストランを よやくしてから、出かけました。</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　駅で 電車の 時間を よやくしました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>電車の 時間を よやく：jadwal kereta dilihat/ditanya (しらべる/聞く).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　友だちに 会う 時間を よやくしました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>会う 時間を よやく：waktu bertemu 決める, bukan 予約.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　毎日 日本語を よやくして います。</span><span class="mark"></span></button>
+<div class="why" hidden><p>日本語を よやく：yang benar 勉強する/復習する.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1</p><p>予約 = memesan tempat/kursi/kamar lebih dulu.</p></div></article>
+<article class="item" data-i="33" data-a="4">
+<div class="stem"><span class="num">4</span><div class="stemtext">つたえる</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　先生の 話を つたえて、ノートに 書きました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>先生の 話を つたえて：yang benar 聞く.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　この みちを つたえて、駅まで 歩きました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>みちを つたえて：yang benar 歩く/通る.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ケーキを つたえて、食べました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>ケーキを つたえて：yang benar 買う/もらう.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　田中さんに 「あしたは 休みです」と つたえて ください。</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4</p><p>伝える = menyampaikan pesan/kabar kepada orang.</p></div></article>
+<article class="item" data-i="34" data-a="3">
+<div class="stem"><span class="num">5</span><div class="stemtext">まよう</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　でんしゃが まよって、学校に おくれました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>でんしゃが まよって：kereta とまる, bukan 迷う.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　テストの 点が 悪くて、まよいました。</span><span class="mark"></span></button>
+<div class="why" hidden><p>点が 悪くて まよいました：yang benar かなしかった/しょんぼりした.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　新しい 町で みちが わからなくて、まよいました。</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　毎朝 ７時に まよって、起きます。</span><span class="mark"></span></button>
+<div class="why" hidden><p>毎朝 ７時に まよって：yang benar 決まって (sudah pasti).</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3</p><p>迷う = kehilangan arah, atau ragu memilih.</p></div></article>
+</section>
+<h2>言語知識（文法）・読解　５５分</h2>
+<section id="m6">
+<h3>問題６　（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="35" data-a="3">
+<div class="stem"><span class="num">1</span><div class="stemtext">あしたは 雨が 降っ（　）、試合は 行います。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　たら</span><span class="mark"></span></button>
+<div class="why" hidden><p>たら：menyatakan syarat; 「降ったら試合を行います」bertentangan dengan maksud kalimat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ので</span><span class="mark"></span></button>
+<div class="why" hidden><p>ので：menyatakan sebab; hujan bukan alasan mengadakan pertandingan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ても</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ながら</span><span class="mark"></span></button>
+<div class="why" hidden><p>ながら：butuh ます形 tanpa ます (降りながら), bukan 降っ.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　ても</p><p>〜ても = walaupun. Sambung ke て形: 降る→降って＋も.</p></div></article>
+<article class="item" data-i="36" data-a="1">
+<div class="stem"><span class="num">2</span><div class="stemtext">教室で たばこを 吸っ（　）いけません。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ては</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ても</span><span class="mark"></span></button>
+<div class="why" hidden><p>ても：〜てもいい = boleh; di sini justru larangan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　たら</span><span class="mark"></span></button>
+<div class="why" hidden><p>たら：syarat, tidak menyambung ke いけません.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ので</span><span class="mark"></span></button>
+<div class="why" hidden><p>ので：sebab; tidak membentuk larangan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　ては</p><p>〜てはいけない = dilarang. 吸う→吸って＋は.</p></div></article>
+<article class="item" data-i="37" data-a="4">
+<div class="stem"><span class="num">3</span><div class="stemtext">あしたは ６時に 起き（　）なりません。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　なくても</span><span class="mark"></span></button>
+<div class="why" hidden><p>なくても：〜なくてもいい = tidak perlu; maknanya kebalikan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ないでは</span><span class="mark"></span></button>
+<div class="why" hidden><p>ないでは：bentuk ini butuh 〜ないではいられない (N3), tidak untuk なりません.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　なくて</span><span class="mark"></span></button>
+<div class="why" hidden><p>なくて：hanya menyambung sebab/keadaan (起きなくて、…), tidak dengan なりません.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　なくては</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　なくては</p><p>〜なくてはならない = harus. 起きる→起きない→起きなくては.</p></div></article>
+<article class="item" data-i="38" data-a="2">
+<div class="stem"><span class="num">4</span><div class="stemtext">この 宿題は あした 出さ（　）いいです。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　なくては</span><span class="mark"></span></button>
+<div class="why" hidden><p>なくては：〜なくてはいいません tidak ada; yang benar なくてはならない.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　なくても</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ないでは</span><span class="mark"></span></button>
+<div class="why" hidden><p>ないでは：pola N3, tidak dipakai dengan いい.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　なくて</span><span class="mark"></span></button>
+<div class="why" hidden><p>なくて：tidak membentuk pola "tidak perlu".</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　なくても</p><p>〜なくてもいい = tidak perlu. 出す→出さない→出さなくても.</p></div></article>
+<article class="item" data-i="39" data-a="1">
+<div class="stem"><span class="num">5</span><div class="stemtext">友だちが 作った ケーキを 食べ（　）みました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　て</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　で</span><span class="mark"></span></button>
+<div class="why" hidden><p>で：hanya untuk て形 berakhir んで/いで (飲んで, 泳いで); 食べる bukan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　た</span><span class="mark"></span></button>
+<div class="why" hidden><p>た：〜たみる tidak ada.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ます</span><span class="mark"></span></button>
+<div class="why" hidden><p>ます：tidak bisa langsung + みる.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　て</p><p>〜てみる = mencoba. 食べる→食べて.</p></div></article>
+<article class="item" data-i="40" data-a="3">
+<div class="stem"><span class="num">6</span><div class="stemtext">レポートは もう 書い（　）しまいました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　た</span><span class="mark"></span></button>
+<div class="why" hidden><p>た：〜たしまう tidak ada.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　で</span><span class="mark"></span></button>
+<div class="why" hidden><p>で：書く て形 adalah 書いて (bukan 書いで).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　て</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ます</span><span class="mark"></span></button>
+<div class="why" hidden><p>ます：tidak menyambung ke しまう.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　て</p><p>〜てしまう = selesai (atau menyesal). 書く→書いて.</p></div></article>
+<article class="item" data-i="41" data-a="2">
+<div class="stem"><span class="num">7</span><div class="stemtext">へやの まどが 開け（　）あります。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　た</span><span class="mark"></span></button>
+<div class="why" hidden><p>た：〜たある tidak ada.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　て</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　で</span><span class="mark"></span></button>
+<div class="why" hidden><p>で：開ける て形 adalah 開けて.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ます</span><span class="mark"></span></button>
+<div class="why" hidden><p>ます：tidak menyambung ke ある.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　て</p><p>〜てある = keadaan hasil tindakan orang. 開ける (transitif) → 開けて＋ある.</p></div></article>
+<article class="item" data-i="42" data-a="4">
+<div class="stem"><span class="num">8</span><div class="stemtext">日本に 来てから、日本の 生活に 慣れ（　）きました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　で</span><span class="mark"></span></button>
+<div class="why" hidden><p>で：慣れる て形 bukan 慣れで.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　た</span><span class="mark"></span></button>
+<div class="why" hidden><p>た：〜たきました tidak ada.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ます</span><span class="mark"></span></button>
+<div class="why" hidden><p>ます：tidak menyambung ke きました.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　て</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　て</p><p>〜てくる = perubahan yang berlangsung sampai sekarang. 慣れる→慣れて.</p></div></article>
+<article class="item" data-i="43" data-a="3">
+<div class="stem"><span class="num">9</span><div class="stemtext">引っ越しの 準備で、きのうから 荷物を 片づけ（　）ました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　はじめて</span><span class="mark"></span></button>
+<div class="why" hidden><p>はじめて：bentuk て; 「片づけはじめて」tidak menyambung ke ました.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　はじまる</span><span class="mark"></span></button>
+<div class="why" hidden><p>はじまる：intransitif dan bentuk kamus; butuh が, bukan を.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　はじめ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　はじまった</span><span class="mark"></span></button>
+<div class="why" hidden><p>はじまった：bentuk た dari はじまる; tidak bisa menempel di ます形.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　はじめ</p><p>ます形 tanpa ます + はじめる = mulai melakukan. 片づける→片づけ.</p></div></article>
+<article class="item" data-i="44" data-a="1">
+<div class="stem"><span class="num">10</span><div class="stemtext">アルバイトの お金は、新しい パソコンを 買う（　）使います。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ために</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ように</span><span class="mark"></span></button>
+<div class="why" hidden><p>ように：untuk tujuan biasanya dengan kata kerja non-volisional; 「買うように使います」tidak wajar.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　から</span><span class="mark"></span></button>
+<div class="why" hidden><p>から：sebab; tidak menyatakan tujuan pemakaian uang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ほど</span><span class="mark"></span></button>
+<div class="why" hidden><p>ほど：perbandingan/perkiraan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　ために</p><p>〜ために = untuk tujuan. Kata kerja bentuk kamus + ために.</p></div></article>
+<article class="item" data-i="45" data-a="2">
+<div class="stem"><span class="num">11</span><div class="stemtext">電車に 乗って いる（　）、友だちから 電話が 来ました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　あとで</span><span class="mark"></span></button>
+<div class="why" hidden><p>あとで：「乗っているあとで」tidak nyambung; あとで butuh bentuk た.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　あいだに</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　までに</span><span class="mark"></span></button>
+<div class="why" hidden><p>までに：batas waktu, bukan rentang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ながら</span><span class="mark"></span></button>
+<div class="why" hidden><p>ながら：butuh ます形 (乗りながら), bukan 乗っている.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　あいだに</p><p>〜あいだに = selama (dalam rentang waktu itu) terjadi sesuatu.</p></div></article>
+<article class="item" data-i="46" data-a="4">
+<div class="stem"><span class="num">12</span><div class="stemtext">レポートは 金曜日の ５時（　）出して ください。５時を すぎると、受け取りません。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　まで</span><span class="mark"></span></button>
+<div class="why" hidden><p>まで：menunjukkan batas berkelanjutan (sampai jam 5 terus), bukan tenggat satu kali.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ごろ</span><span class="mark"></span></button>
+<div class="why" hidden><p>ごろ：perkiraan waktu (sekitar jam 5).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　に</span><span class="mark"></span></button>
+<div class="why" hidden><p>に：menunjuk waktu tepat, bukan "paling lambat".</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　までに</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　までに</p><p>〜までに = paling lambat (deadline). Kalimat kedua menegaskan batas.</p></div></article>
+<article class="item" data-i="47" data-a="1">
+<div class="stem"><span class="num">13</span><div class="stemtext">先生は わたしに 「もう 一度 来る（　）」と 言いました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ように</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ために</span><span class="mark"></span></button>
+<div class="why" hidden><p>ために：tujuan; 「来るために言いました」tidak menyatakan permintaan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　そうに</span><span class="mark"></span></button>
+<div class="why" hidden><p>そうに：〜そうに言う = berkata seolah-olah; tidak menyambung ke kutipan perintah.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　らしく</span><span class="mark"></span></button>
+<div class="why" hidden><p>らしく：〜らしく = seperti/sebagai; tidak membentuk permintaan.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　ように</p><p>〜ように言う = menyuruh/meminta secara tidak langsung. Kamus + ように.</p></div></article>
+<article class="item" data-i="48" data-a="3">
+<div class="stem"><span class="num">14</span><div class="stemtext">空が 暗いですから、午後から 雨が 降る（　）しれません。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　しか</span><span class="mark"></span></button>
+<div class="why" hidden><p>しか：butuh negatif dan bermakna "hanya".</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　ほど</span><span class="mark"></span></button>
+<div class="why" hidden><p>ほど：perkiraan tingkat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　かも</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　でも</span><span class="mark"></span></button>
+<div class="why" hidden><p>でも：「降るでもしれません」tidak ada.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　かも</p><p>〜かもしれない = mungkin. Pasangan tetap かも＋しれません.</p></div></article>
+<article class="item" data-i="49" data-a="2">
+<div class="stem"><span class="num">15</span><div class="stemtext">友だちが 引っ越しを 手伝って（　）ました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　あげ</span><span class="mark"></span></button>
+<div class="why" hidden><p>あげ：〜てあげる = saya melakukan untuk orang lain; subjeknya terbalik.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　くれ</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　もらい</span><span class="mark"></span></button>
+<div class="why" hidden><p>もらい：〜てもらう butuh に (友だちに手伝ってもらいました), bukan が.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　いただき</span><span class="mark"></span></button>
+<div class="why" hidden><p>いただき：sama seperti もらい, dan terlalu hormat untuk teman.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　くれ</p><p>〜てくれる = orang lain melakukan untuk saya. Subjek 友だちが → くれました.</p></div></article>
+</section>
+<section id="m7">
+<h3>問題７　つぎの 文の ★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<article class="item" data-i="50" data-a="3">
+<div class="stem"><span class="num">1</span><div class="stemtext">わたしは ［　］［　］<span class="star">★</span>［　］ ことに しました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　来月</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: わたしは ／ 来月（1）／ 新しい（4）／ <strong>アパートに（3）</strong> ／ 引っ越す（2）ことに しました。★ = slot ke-3.</p><p>来月 = keterangan waktu di depan; 新しい menerangkan アパート; 引っ越す harus tepat sebelum ことに しました.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　引っ越す</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: わたしは ／ 来月（1）／ 新しい（4）／ <strong>アパートに（3）</strong> ／ 引っ越す（2）ことに しました。★ = slot ke-3.</p><p>来月 = keterangan waktu di depan; 新しい menerangkan アパート; 引っ越す harus tepat sebelum ことに しました.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　アパートに</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　新しい</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: わたしは ／ 来月（1）／ 新しい（4）／ <strong>アパートに（3）</strong> ／ 引っ越す（2）ことに しました。★ = slot ke-3.</p><p>来月 = keterangan waktu di depan; 新しい menerangkan アパート; 引っ越す harus tepat sebelum ことに しました.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　アパートに</p><p>Urutan: わたしは ／ 来月（1）／ 新しい（4）／ <strong>アパートに（3）</strong> ／ 引っ越す（2）ことに しました。★ = slot ke-3.</p><p>来月 = keterangan waktu di depan; 新しい menerangkan アパート; 引っ越す harus tepat sebelum ことに しました.</p></div></article>
+<article class="item" data-i="51" data-a="1">
+<div class="stem"><span class="num">2</span><div class="stemtext">［　］［　］<span class="star">★</span>［　］ 手伝って くれました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　荷物を</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　友だちが</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: <strong>友だちが（2）</strong> ／ 引っ越しの（4）／ <strong>荷物を（1）</strong> ／ 運ぶのを（3）／ 手伝って くれました。★ = 荷物を.</p><p>友だちが = subjek di awal; 引っ越しの menerangkan 荷物; 運ぶのを adalah objek dari 手伝う.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　運ぶのを</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: <strong>友だちが（2）</strong> ／ 引っ越しの（4）／ <strong>荷物を（1）</strong> ／ 運ぶのを（3）／ 手伝って くれました。★ = 荷物を.</p><p>友だちが = subjek di awal; 引っ越しの menerangkan 荷物; 運ぶのを adalah objek dari 手伝う.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　引っ越しの</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: <strong>友だちが（2）</strong> ／ 引っ越しの（4）／ <strong>荷物を（1）</strong> ／ 運ぶのを（3）／ 手伝って くれました。★ = 荷物を.</p><p>友だちが = subjek di awal; 引っ越しの menerangkan 荷物; 運ぶのを adalah objek dari 手伝う.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　荷物を</p><p>Urutan: <strong>友だちが（2）</strong> ／ 引っ越しの（4）／ <strong>荷物を（1）</strong> ／ 運ぶのを（3）／ 手伝って くれました。★ = 荷物を.</p><p>友だちが = subjek di awal; 引っ越しの menerangkan 荷物; 運ぶのを adalah objek dari 手伝う.</p></div></article>
+<article class="item" data-i="52" data-a="4">
+<div class="stem"><span class="num">3</span><div class="stemtext">［　］［　］<span class="star">★</span>［　］ ください。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　出る</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: 教室を（3）／ 出る（1）／ <strong>ときは（4）</strong> ／ 電気を 消して（2）／ ください。★ = ときは.</p><p>出る + ときは = "saat keluar"; 電気を消して + ください = permintaan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　電気を 消して</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: 教室を（3）／ 出る（1）／ <strong>ときは（4）</strong> ／ 電気を 消して（2）／ ください。★ = ときは.</p><p>出る + ときは = "saat keluar"; 電気を消して + ください = permintaan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　教室を</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: 教室を（3）／ 出る（1）／ <strong>ときは（4）</strong> ／ 電気を 消して（2）／ ください。★ = ときは.</p><p>出る + ときは = "saat keluar"; 電気を消して + ください = permintaan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ときは</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　ときは</p><p>Urutan: 教室を（3）／ 出る（1）／ <strong>ときは（4）</strong> ／ 電気を 消して（2）／ ください。★ = ときは.</p><p>出る + ときは = "saat keluar"; 電気を消して + ください = permintaan.</p></div></article>
+<article class="item" data-i="53" data-a="2">
+<div class="stem"><span class="num">4</span><div class="stemtext">この 町は ［　］［　］<span class="star">★</span>［　］ ので、すぐに 気に 入りました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　近いし</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: この 町は ／ 駅から（4）／ 近いし（1）／ <strong>スーパーも（2）</strong> ／ ある（3）ので、…★ = スーパーも.</p><p>近いし menuntut ある di belakang subjek スーパーも; ので menutup klausa.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　スーパーも</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　ある</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: この 町は ／ 駅から（4）／ 近いし（1）／ <strong>スーパーも（2）</strong> ／ ある（3）ので、…★ = スーパーも.</p><p>近いし menuntut ある di belakang subjek スーパーも; ので menutup klausa.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　駅から</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: この 町は ／ 駅から（4）／ 近いし（1）／ <strong>スーパーも（2）</strong> ／ ある（3）ので、…★ = スーパーも.</p><p>近いし menuntut ある di belakang subjek スーパーも; ので menutup klausa.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　スーパーも</p><p>Urutan: この 町は ／ 駅から（4）／ 近いし（1）／ <strong>スーパーも（2）</strong> ／ ある（3）ので、…★ = スーパーも.</p><p>近いし menuntut ある di belakang subjek スーパーも; ので menutup klausa.</p></div></article>
+<article class="item" data-i="54" data-a="3">
+<div class="stem"><span class="num">5</span><div class="stemtext">［　］［　］<span class="star">★</span>［　］ しまいました。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　しかられて</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: アルバイトに（4）／ 遅れて（2）／ <strong>店長に（3）</strong> ／ しかられて（1）／ しまいました。★ = 店長に.</p><p>アルバイトに遅れて = sebab; 店長にしかられて = akibat; しまいました menutup kalimat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　遅れて</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: アルバイトに（4）／ 遅れて（2）／ <strong>店長に（3）</strong> ／ しかられて（1）／ しまいました。★ = 店長に.</p><p>アルバイトに遅れて = sebab; 店長にしかられて = akibat; しまいました menutup kalimat.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　店長に</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　アルバイトに</span><span class="mark"></span></button>
+<div class="why" hidden><p>Urutan: アルバイトに（4）／ 遅れて（2）／ <strong>店長に（3）</strong> ／ しかられて（1）／ しまいました。★ = 店長に.</p><p>アルバイトに遅れて = sebab; 店長にしかられて = akibat; しまいました menutup kalimat.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　店長に</p><p>Urutan: アルバイトに（4）／ 遅れて（2）／ <strong>店長に（3）</strong> ／ しかられて（1）／ しまいました。★ = 店長に.</p><p>アルバイトに遅れて = sebab; 店長にしかられて = akibat; しまいました menutup kalimat.</p></div></article>
+</section>
+<section id="m8">
+<h3>問題８　つぎの 文章の（１）（２）（３）（４）（５）に 何を 入れますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<div class="passage">
+<p>わたしは 先月、駅の 近くの アパートに 引っ越しました。前の 家は 駅から 遠くて、毎朝 １時間も かかりました。今の アパートは 駅まで 歩いて ５分（１）、とても 便利です。</p>
+<p>近所には スーパーも 病院も ありますから、生活は とても（２）。</p>
+<p>引っ越した 日、となりの 部屋の 人に 会いました。その 人は「何か わからない ことが あったら、いつでも（３）ください」と 言って くれました。わたしは まだ この 町の ことを よく 知りませんが、これから 近所の 人と 仲よく して、もっと この 町の ことを（４）と 思って います。来週は、町の 公園を きれいに する 活動に（５）つもりです。</p>
+</div>
+<article class="item" data-i="55" data-a="2">
+<div class="stem"><span class="num">（１）</span><div class="stemtext"></div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ぐらい</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 ぐらい／4 ほど：perkiraan jumlah, tidak menyambung dua klausa.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　なので</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　しか</span><span class="mark"></span></button>
+<div class="why" hidden><p>しか：butuh negatif dan bermakna batasan.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ほど</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 ぐらい／4 ほど：perkiraan jumlah, tidak menyambung dua klausa.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　なので</p><p>「駅まで 歩いて ５分（なので）、とても 便利です」。Klausa sebab → ので.</p></div></article>
+<article class="item" data-i="56" data-a="3">
+<div class="stem"><span class="num">（２）</span><div class="stemtext"></div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　便利でした</span><span class="mark"></span></button>
+<div class="why" hidden><p>便利でした：lampau; konteksnya keadaan sekarang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　便利に</span><span class="mark"></span></button>
+<div class="why" hidden><p>便利に：hanya untuk + なる/する.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　便利です</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　便利な</span><span class="mark"></span></button>
+<div class="why" hidden><p>便利な：bentuk yang menempel ke nomina, tidak mengakhiri kalimat.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　便利です</p><p>Kalimat berakhir dengan 「とても（　）。」 dan menjelaskan keadaan sekarang → bentuk です.</p></div></article>
+<article class="item" data-i="57" data-a="1">
+<div class="stem"><span class="num">（３）</span><div class="stemtext"></div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　聞いて</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　聞く</span><span class="mark"></span></button>
+<div class="why" hidden><p>聞く：tidak bisa langsung + ください.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　聞いた</span><span class="mark"></span></button>
+<div class="why" hidden><p>3 聞いた／4 聞き：bentuk salah untuk ください.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　聞き</span><span class="mark"></span></button>
+<div class="why" hidden><p>3 聞いた／4 聞き：bentuk salah untuk ください.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　聞いて</p><p>「いつでも（聞いて）ください」= silakan bertanya kapan saja. 聞く→聞いて＋ください.</p></div></article>
+<article class="item" data-i="58" data-a="4">
+<div class="stem"><span class="num">（４）</span><div class="stemtext"></div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　知る</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 知る／3 知ります：〜と思います setelah bentuk kamus berarti "saya kira orang lain akan tahu", tidak cocok dengan わたし.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　知って</span><span class="mark"></span></button>
+<div class="why" hidden><p>知って：「知ってと思います」tidak gramatikal.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　知ります</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 知る／3 知ります：〜と思います setelah bentuk kamus berarti "saya kira orang lain akan tahu", tidak cocok dengan わたし.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　知りたい</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　知りたい</p><p>「もっと この 町の ことを（知りたい）と 思って います」= ingin lebih tahu.</p></div></article>
+<article class="item" data-i="59" data-a="1">
+<div class="stem"><span class="num">（５）</span><div class="stemtext"></div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　参加する</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　参加して</span><span class="mark"></span></button>
+<div class="why" hidden><p>2 参加して／4 参加し：bentuk て/ます-stem tidak bisa + つもり.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　参加します</span><span class="mark"></span></button>
+<div class="why" hidden><p>参加します：bentuk ます tidak bisa langsung + つもり.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　参加し</span><span class="mark"></span></button>
+<div class="why" hidden><p>2 参加して／4 参加し：bentuk て/ます-stem tidak bisa + つもり.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 1　参加する</p><p>「活動に（参加する）つもりです」。つもり menempel pada bentuk kamus.</p></div></article>
+</section>
+<h2>読解</h2>
+<section id="m9">
+<h3>問題９　つぎの 文章を 読んで、質問に 答えて ください。答えは 1・2・3・4から いちばん いい ものを ひとつ えらんで ください。</h3>
+<div class="passage">
+<p>田中さん<br>
+　あしたの アルバイトは、いつもの １０時からですが、９時半に 来て ください。新しく 入った 人の 研修が あるので、みんなで 準備を します。ユニフォームは 店に ありますから、持って こなくて いいです。でも、黒い くつは 自分で 持って きて ください。<br>
+　　　　　　　　　　　　　店長</p>
+</div>
+<article class="item" data-i="60" data-a="2">
+<div class="stem"><span class="num">1</span><div class="stemtext">田中さんは あした 何時に 店に 行きますか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　９時</span><span class="mark"></span></button>
+<div class="why" hidden><p>９時：tidak disebut; terlalu pagi.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　９時半</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　１０時</span><span class="mark"></span></button>
+<div class="why" hidden><p>１０時：itu jam mulai kerja biasa, bukan jam datang yang diminta.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　１０時半</span><span class="mark"></span></button>
+<div class="why" hidden><p>１０時半：tidak disebut sama sekali.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　９時半</p><p>根拠: 「あしたの アルバイトは、いつもの １０時からですが、９時半に 来て ください」。</p></div></article>
+<div class="passage">
+<p>この アパートの ごみは、毎週 月曜日と 木曜日の 朝 ８時までに、アパートの 前の ごみ置き場に 出して ください。火曜日と 金曜日は、びんと かんだけを 出す ことが できます。日曜日は ごみを 出さないで ください。きまった 日 以外に 出した ごみは、集めません。</p>
+</div>
+<article class="item" data-i="61" data-a="3">
+<div class="stem"><span class="num">2</span><div class="stemtext">水曜日に 出す ことが できる ごみは どれですか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　ふつうの ごみ</span><span class="mark"></span></button>
+<div class="why" hidden><p>ふつうの ごみ：hanya 月・木.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　びんと かん</span><span class="mark"></span></button>
+<div class="why" hidden><p>びんと かん：hanya 火・金.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　何も 出せません</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　ふつうの ごみと びん</span><span class="mark"></span></button>
+<div class="why" hidden><p>ふつうの ごみと びん：dua-duanya salah hari.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　何も 出せません</p><p>根拠: 通常ごみ = 月・木, びん・かん = 火・金, 日曜 = dilarang, dan 「きまった 日 以外に 出した ごみは、集めません」. 水曜 tidak termasuk hari mana pun.</p></div></article>
+<div class="passage">
+<p>わたしの 家の 近くに、小さい 本屋が あります。店の 人は いつも 元気に あいさつして くれます。わたしは そこで よく 本を 買います。値段は スーパーより 少し 高いですが、店の 人が 本の ことを よく 知って いて、話を 聞くのが 楽しいです。この 本屋が なくなったら こまるなと 思って います。</p>
+</div>
+<article class="item" data-i="62" data-a="4">
+<div class="stem"><span class="num">3</span><div class="stemtext">この 人が この 本屋で 本を 買うのは なぜですか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　安いから</span><span class="mark"></span></button>
+<div class="why" hidden><p>安いから：bertentangan dengan 「少し 高い」.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　店が 大きいから</span><span class="mark"></span></button>
+<div class="why" hidden><p>店が 大きいから：teks menyebut 「小さい 本屋」.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　友だちが 働いて いるから</span><span class="mark"></span></button>
+<div class="why" hidden><p>友だちが 働いて いるから：tidak disebut.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　店の 人と 話すのが 楽しいから</span><span class="mark"></span></button>
+</div>
+<div class="expl" hidden><p class="ans">→ 4　店の 人と 話すのが 楽しいから</p><p>根拠: 「値段は スーパーより 少し 高いですが、店の 人が 本の ことを よく 知って いて、話を 聞くのが 楽しいです」。Alasan yang dinyatakan adalah obrolannya.</p></div></article>
+<div class="notice">
+<h4>いらなくなった 物の 回収について</h4>
+<ul>
+<li>回収は 毎月 第２土曜日です。前の 週の 金曜日までに、電話で 申し込んで ください。</li>
+<li>料金は １つ ５００円です。５つ以上 出す 人は、全部の 料金が １０％ 安く なります。</li>
+<li>テレビと れいぞうこは 回収できません。</li>
+<li>当日の 朝 ８時までに、家の 前に 出して ください。</li>
+</ul>
+</div>
+<article class="item" data-i="63" data-a="2">
+<div class="stem"><span class="num">4</span><div class="stemtext">６つ 出す 人は、いくら はらいますか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　２５００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>２５００円：diskon dihitung dari angka yang salah (5 buah).</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　２７００円</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　３０００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>３０００円：lupa diskon.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　３５００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>３５００円：menambah, bukan mengurangi.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　２７００円</p><p>根拠: 「１つ ５００円」＋「５つ以上 出す 人は、全部の 料金が １０％ 安く なります」。6 × 500 = 3000, diskon 10% = 300 → 2700.</p></div></article>
+</section>
+<section id="m10">
+<h3>問題10　つぎの 文章を 読んで、質問に 答えて ください。</h3>
+<div class="passage">
+<p>わたしは 大学に 入ってから、駅前の コンビニで アルバイトを して います。はじめの ころは、お客さんが 何を 言って いるか よく わからなくて、とても こまりました。レジの 仕事も おそくて、店長に 何度も しかられました。店の 仕事は 覚える ことが 多くて、毎晩 ノートに 書いて いました。家に 帰ると、すぐ ねて しまう ことも ありました。</p>
+<p>ある 日、いつも 来る おじいさんが「この 店の 人は みんな やさしいね」と 言いました。その ことばを 聞いた とき、わたしは とても うれしく なりました。それからは、わからない ことは 自分から 店長に 聞く ことに しました。店には 同じ 大学の 先輩も いて、休みの 時間に いろいろ 教えて もらいました。今では、レジの 仕事にも なれて、お客さんと 少し 話す ことも できます。</p>
+<p>アルバイトを して よかったと 思うのは、お金が もらえる ことでは ありません。お客さんや 店長と 話す ことで、日本語が 前より 上手に なった ことです。お客さんの 名前も 少し 覚えて、自分から 声を かける ことも あります。わたしは これからも、この 店で 働きたいと 思って います。</p>
+</div>
+<article class="item" data-i="64" data-a="2">
+<div class="stem"><span class="num">5</span><div class="stemtext">アルバイトを 始めた ころ、この 人は どう 思いましたか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　たのしかったです</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 たのしかった／3 うれしかった：reaksi positif, tidak sesuai dengan kesulitan awal.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　こまりました</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　うれしかったです</span><span class="mark"></span></button>
+<div class="why" hidden><p>1 たのしかった／3 うれしかった：reaksi positif, tidak sesuai dengan kesulitan awal.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　さびしかったです</span><span class="mark"></span></button>
+<div class="why" hidden><p>さびしかった：tidak disebut; soal kesepian bukan kesulitan bahasa.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　こまりました</p><p>根拠: 「はじめの ころは、お客さんが 何を 言って いるか よく わからなくて、とても こまりました」。</p></div></article>
+<article class="item" data-i="65" data-a="3">
+<div class="stem"><span class="num">6</span><div class="stemtext">この 人が とても うれしく なったのは なぜですか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　店長に しかられたから</span><span class="mark"></span></button>
+<div class="why" hidden><p>店長に しかられたから：itu sebab こまった, bukan sebab senang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　レジが はやく なったから</span><span class="mark"></span></button>
+<div class="why" hidden><p>レジが はやく なったから：terjadi belakangan, bukan pemicu rasa senang.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　お客さんの ことばを 聞いたから</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　お金が もらえたから</span><span class="mark"></span></button>
+<div class="why" hidden><p>お金が もらえたから：teks justru mengatakan uang bukan alasan utama.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　お客さんの ことばを 聞いたから</p><p>根拠: 「『この 店の 人は みんな やさしいね』と 言いました。その ことばを 聞いた とき、わたしは とても うれしく なりました」。</p></div></article>
+<article class="item" data-i="66" data-a="2">
+<div class="stem"><span class="num">7</span><div class="stemtext">この 文章の 内容と 合って いる ものは どれですか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　お金が いちばん 大切だと 思って いる</span><span class="mark"></span></button>
+<div class="why" hidden><p>お金が いちばん 大切：bertentangan dengan kalimat di atas.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　お客さんや 店長と 話して 日本語が 上手に なった</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　店長の ことが きらいだ</span><span class="mark"></span></button>
+<div class="why" hidden><p>店長の ことが きらいだ：tidak disebut; hubungannya justru membaik.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　来月 アルバイトを やめる</span><span class="mark"></span></button>
+<div class="why" hidden><p>来月 やめる：bertentangan dengan 「これからも 働きたい」.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　お客さんや 店長と 話して 日本語が 上手に なった</p><p>根拠: 「アルバイトを して よかったと 思うのは、お金が もらえる ことでは ありません。…日本語が 前より 上手に なった ことです」。</p></div></article>
+</section>
+<section id="m11">
+<h3>問題11　つぎの お知らせを 読んで、質問に 答えて ください。</h3>
+<div class="notice">
+<h4>町の スポーツセンター　利用案内</h4>
+<ul>
+<li>利用時間：午前９時〜午後９時（月曜日は 休み）</li>
+<li>料金：大人 １回 ６００円／学生 １回 ３００円</li>
+<li>回数券：１０枚つづり ５０００円（大人のみ）。買った 日から ６か月 使えます。</li>
+<li>ロッカー：１か月 ３００円（申し込みが 必要です）</li>
+<li>受付は １階です。２階の プールと 体育館は、受付の あとで 利用して ください。</li>
+<li>飲み物は 持って きても いいですが、食べ物は ２階の 休み室で 食べて ください。</li>
+<li>車で 来る 人は、駐車場が ３０台までですから、早めに 来て ください。</li>
+<li>初めて 来る 人は、受付で 住所と 名前を 書いて ください。</li>
+<li>毎月 第３日曜日は「家族の 日」です。家族で 来た 人は、全員 半額に なります。申し込みは いりません。</li>
+<li>団体（１０人以上）で 来る ときは、１週間 前までに 電話で 申し込んで ください。</li>
+<li>くつは 自分で 持って きて ください。貸す ことは できません。</li>
+<li>プールは 小学生から 利用できます。</li>
+</ul>
+</div>
+<article class="item" data-i="67" data-a="2">
+<div class="stem"><span class="num">8</span><div class="stemtext">大人２人と 学生１人が、第３日曜日に 家族で 来ました。３人で いくら はらいますか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　９００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>９００円：hanya 大人 yang dihitung setengah, siswa tidak.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　７５０円</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　１５００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>１５００円：lupa diskon 半額.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　３０００円</span><span class="mark"></span></button>
+<div class="why" hidden><p>３０００円：mengalikan dua kali (harga dewasa untuk semua).</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 2　７５０円</p><p>Hitung: 大人 600×2 = 1200, 学生 300 → total 1500. 第３日曜日 = 家族の 日, semua半額 → 1500 ÷ 2 = 750.</p></div></article>
+<article class="item" data-i="68" data-a="3">
+<div class="stem"><span class="num">9</span><div class="stemtext">この スポーツセンターに ついて、正しい ものは どれですか。</div></div>
+<p class="tried" lang="id" hidden>sudah dicoba</p>
+<div class="opt"><button type="button" data-n="1"><span>1　月曜日も 利用できる</span><span class="mark"></span></button>
+<div class="why" hidden><p>月曜日も 利用できる：bertentangan dengan 「月曜日は 休み」.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="2"><span>2　くつを 借りる ことが できる</span><span class="mark"></span></button>
+<div class="why" hidden><p>くつを 借りる ことが できる：bertentangan dengan 「貸す ことは できません」.</p></div>
+</div>
+<div class="opt"><button type="button" data-n="3"><span>3　午後９時まで 利用できる</span><span class="mark"></span></button>
+</div>
+<div class="opt"><button type="button" data-n="4"><span>4　学生は いつも 無料だ</span><span class="mark"></span></button>
+<div class="why" hidden><p>学生は いつも 無料だ：学生は １回 ３００円.</p></div>
+</div>
+<div class="expl" hidden><p class="ans">→ 3　午後９時まで 利用できる</p><p>根拠: 「利用時間：午前９時〜午後９時」。</p></div></article>
+</section>
+</main>
+<footer><a href="index.html">Daftar tes</a><a href="mock03.html">Lanjut ke 第3回</a></footer>
+<script>
+(function () {
+  var KEY = document.body.getAttribute('data-key');
+  var items = document.querySelectorAll('.item');
+  var state = load();
+
+  function load() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY));
+      if (s && typeof s === 'object') return s;
+    } catch (e) {}
+    return {};
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  function get(i) {
+    var s = state[i] || {};
+    return { wrong: Array.isArray(s.wrong) ? s.wrong : [], solved: s.solved === true };
+  }
+  function paint(el) {
+    var st = get(el.getAttribute('data-i'));
+    var answer = Number(el.getAttribute('data-a'));
+    el.querySelectorAll('button[data-n]').forEach(function (btn) {
+      var n = Number(btn.getAttribute('data-n'));
+      var wrong = st.wrong.indexOf(n) !== -1;
+      var right = st.solved && n === answer;
+      btn.classList.toggle('wrong', wrong);
+      btn.classList.toggle('right', right);
+      btn.disabled = wrong || st.solved;
+      btn.querySelector('.mark').textContent = right ? '✓' : wrong ? '✗' : '';
+      var why = btn.parentNode.querySelector('.why');
+      if (why) why.hidden = !wrong;
+    });
+    el.querySelector('.expl').hidden = !st.solved;
+    el.querySelector('.tried').hidden = !st.wrong.length;
+  }
+  function render() {
+    var score = 0;
+    items.forEach(function (el) {
+      paint(el);
+      var st = get(el.getAttribute('data-i'));
+      if (st.solved && !st.wrong.length) score++;
+    });
+    document.getElementById('score').textContent = 'benar ' + score + '/' + items.length;
+  }
+
+  document.querySelector('main').addEventListener('click', function (ev) {
+    var btn = ev.target.closest('button[data-n]');
+    if (!btn || btn.disabled) return;
+    var el = btn.closest('.item');
+    var i = el.getAttribute('data-i');
+    var n = Number(btn.getAttribute('data-n'));
+    var st = get(i);
+    if (st.solved) return;
+    if (n === Number(el.getAttribute('data-a'))) st.solved = true;
+    else if (st.wrong.indexOf(n) === -1) st.wrong.push(n);
+    state[i] = st;
+    save();
+    render();
+  });
+  document.getElementById('reset').addEventListener('click', function () {
+    if (!confirm('Hapus semua jawaban untuk tes ini?')) return;
+    state = {};
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    render();
+  });
+  // coming back with the Back button can restore a stale page
+  window.addEventListener('pageshow', function (ev) {
+    if (ev.persisted) { state = load(); render(); }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

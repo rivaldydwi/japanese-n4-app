@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Latihan JLPT N4</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0 auto;max-width:40rem;padding:0 .75rem 2rem;font-size:17px;line-height:1.8;color:#111;background:#fff;
+ font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+ overflow-wrap:anywhere}
+[hidden]{display:none!important}
+p{margin:0 0 .4rem}
+a{color:#14467a}
+header.bar{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid #ccc;margin:0 -.75rem;padding:.25rem .75rem}
+.barrow{display:flex;align-items:center;gap:.5rem}
+.bartitle{flex:1;min-width:0;font-size:.78rem;line-height:1.4}
+.score{font-size:.82rem;border:1px solid #999;border-radius:1rem;padding:.1rem .6rem;white-space:nowrap}
+#reset{min-height:44px;min-width:44px;padding:0 .7rem;font:inherit;font-size:.82rem;background:#fff;color:#111;
+ border:1px solid #999;border-radius:.4rem}
+nav.chips{display:flex;gap:.35rem;overflow-x:auto;padding:.25rem 0}
+nav.chips a{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;
+ padding:0 .6rem;font-size:.82rem;text-decoration:none;color:#111;border:1px solid #bbb;border-radius:.4rem}
+h2{font-size:1.05rem;border-bottom:2px solid #111;margin:1.75rem 0 .5rem;padding-bottom:.2rem}
+section{scroll-margin-top:7.5rem}
+h3{font-size:.95rem;background:#eee;border-left:3px solid #111;padding:.5rem .6rem;margin:1.25rem 0 .75rem}
+.passage,.notice{border:1px solid #888;border-radius:.3rem;padding:.75rem .85rem;margin:1rem 0;line-height:1.95}
+.passage p{text-indent:1em}
+.notice h4{margin:0 0 .5rem;font-size:1rem;text-align:center}
+.notice ul{margin:0;padding-left:1.2rem}
+.small{font-size:.85rem;color:#444}
+.item{margin:0 0 1.75rem}
+.stem{display:flex;gap:.6rem;margin-bottom:.5rem}
+.num{flex:none;min-width:1.5rem;font-weight:700}
+.stemtext{flex:1;min-width:0}
+u{text-decoration-thickness:1px;text-underline-offset:4px}
+.blank{display:inline-block;min-width:3em;border-bottom:1px solid #111}
+.star{display:inline-block;border:1px solid #111;padding:0 .3em;font-size:.8em;line-height:1.4}
+.tried{font-size:.78rem;color:#8a4b00}
+.opt{margin-bottom:.45rem}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;min-height:48px;
+ padding:.45rem .75rem;font:inherit;line-height:1.6;text-align:left;color:#111;-webkit-text-fill-color:#111;
+ background:#fff;border:2px solid #bbb;border-radius:.45rem;opacity:1;touch-action:manipulation;
+ transition:background-color 120ms,border-color 120ms}
+.mark{flex:none;font-weight:700}
+.opt button.wrong{border-color:#c62828;background:#fdecea}
+.opt button.right{border-color:#2e7d32;background:#e8f5e9}
+.why{font-size:.86rem;color:#555;line-height:1.7;margin:.3rem 0 .6rem 1.25rem}
+.expl{font-size:.92rem;line-height:1.75;border-left:3px solid #2e7d32;padding:.2rem 0 .2rem .75rem;margin-top:.6rem}
+.ans{font-weight:700}
+footer{display:flex;flex-wrap:wrap;gap:.5rem;border-top:1px solid #ccc;padding-top:1rem;margin-top:2rem}
+footer a,.card{border:1px solid #999;border-radius:.45rem;text-decoration:none}
+footer a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 .5rem}
+h1{font-size:1.2rem;margin:1.25rem 0 .5rem}
+.card{display:flex;justify-content:space-between;align-items:center;gap:.75rem;min-height:64px;padding:.5rem .9rem;
+ margin:.75rem 0;color:#111}
+.card strong{font-size:1.15rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Latihan <span lang="ja">JLPT N4 模擬試験</span></h1>
+<p>Ketuk jawaban: kalau salah muncul alasannya dan bisa coba lagi, kalau benar muncul penjelasan; skor hanya menghitung yang benar pada ketukan pertama.</p>
+<a class="card" href="mock01.html" data-key="jlpt-n4-mock01-v1" data-total="69"><strong lang="ja">第1回</strong><span class="progress">0/69 benar</span></a>
+<a class="card" href="mock02.html" data-key="jlpt-n4-mock02-v1" data-total="69"><strong lang="ja">第2回</strong><span class="progress">0/69 benar</span></a>
+<a class="card" href="mock03.html" data-key="jlpt-n4-mock03-v1" data-total="69"><strong lang="ja">第3回</strong><span class="progress">0/69 benar</span></a>
+<a class="card" href="mock04.html" data-key="jlpt-n4-mock04-v1" data-total="69"><strong lang="ja">第4回</strong><span class="progress">0/69 benar</span></a>
+</main>
+<script>
+(function () {
+  function render() {
+    document.querySelectorAll('.card').forEach(function (card) {
+      var score = 0;
+      try {
+        var s = JSON.parse(localStorage.getItem(card.getAttribute('data-key'))) || {};
+        Object.keys(s).forEach(function (i) {
+          if (s[i] && s[i].solved === true && Array.isArray(s[i].wrong) && !s[i].wrong.length) score++;
+        });
+      } catch (e) {}
+      card.querySelector('.progress').textContent = score + '/' + card.getAttribute('data-total') + ' benar';
+    });
+  }
+  window.addEventListener('pageshow', render);
+  render();
+})();
+</script>
+</body>
+</html>
