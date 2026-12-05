@@ -400,7 +400,17 @@ def storage_key(n):
     return f"jlpt-n4-mock{n:02d}-v1"
 
 
-def page(title, body, script, body_attrs=''):
+FLASH_CSS = """
+.flash{display:block;min-height:64px;padding:.75rem .9rem;margin:.75rem 0 1.25rem;border-radius:.45rem;
+ background:#14467a;color:#fff;text-decoration:none}
+.flash strong{display:block;font-size:1.15rem}
+.flash span{display:block;font-size:.88rem;line-height:1.5}
+"""
+
+FLASH_LINK = '<a class="flash" href="flashcard.html"><strong>Flashcard Kanji, Kotoba, Bunpou</strong><span>169 kanji, 630 kata, 124 pola kalimat - ketuk kartu untuk membalik.</span></a>'
+
+
+def page(title, body, script, body_attrs='', extra_css=''):
     return f"""<!DOCTYPE html>
 <html lang="id">
 <head>
@@ -408,7 +418,7 @@ def page(title, body, script, body_attrs=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
 <title>{title}</title>
-<style>{CSS}</style>
+<style>{CSS}{extra_css}</style>
 </head>
 <body{body_attrs}>
 {body}
@@ -454,10 +464,11 @@ def render_index(mocks):
         for d in mocks)
     body = f"""<main>
 <h1>Latihan <span lang="ja">JLPT N4 模擬試験</span></h1>
+{FLASH_LINK}
 <p>Ketuk jawaban: kalau salah muncul alasannya dan bisa coba lagi, kalau benar muncul penjelasan; skor hanya menghitung yang benar pada ketukan pertama.</p>
 {cards}
 </main>"""
-    return page('Latihan JLPT N4', body, INDEX_JS)
+    return page('Latihan JLPT N4', body, INDEX_JS, extra_css=FLASH_CSS)
 
 
 # ---------------------------------------------------------------- report
